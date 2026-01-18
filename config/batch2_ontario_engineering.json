@@ -1,0 +1,59 @@
+{
+  "institutions": [
+    {
+      "name": "University of Windsor",
+      "url": "https://www.uwindsor.ca/engineering/",
+      "programsPath": "/engineering"
+    },
+    {
+      "name": "Ontario Tech University",
+      "url": "https://ontariotechu.ca/programs/engineering/",
+      "programsPath": "/engineering"
+    },
+    {
+      "name": "Royal Military College of Canada",
+      "url": "https://www.rmc-cmr.ca/en/registrars-office/engineering-programs",
+      "programsPath": "/engineering"
+    },
+    {
+      "name": "Lakehead University",
+      "url": "https://www.lakeheadu.ca/programs/departments/engineering",
+      "programsPath": "/engineering"
+    },
+    {
+      "name": "Wilfrid Laurier University",
+      "url": "https://www.wlu.ca/programs/science/undergraduate/engineering/index.html",
+      "programsPath": "/engineering"
+    },
+    {
+      "name": "Brock University",
+      "url": "https://brocku.ca/programs/undergraduate/engineering/",
+      "programsPath": "/engineering"
+    },
+    {
+      "name": "Laurentian University",
+      "url": "https://laurentian.ca/program/engineering",
+      "programsPath": "/engineering"
+    },
+    {
+      "name": "Trent University",
+      "url": "https://www.trentu.ca/futurestudents/program/engineering",
+      "programsPath": "/engineering"
+    },
+    {
+      "name": "Nipissing University",
+      "url": "https://www.nipissingu.ca/academics/faculties/applied-and-professional-studies/engineering",
+      "programsPath": "/engineering"
+    },
+    {
+      "name": "Algoma University",
+      "url": "https://algomau.ca/academics/undergraduate-programs/engineering/",
+      "programsPath": "/engineering"
+    }
+  ],
+  "scraping": {
+    "requestDelayMs": 3500,
+    "requestTimeoutMs": 60000,
+    "maxRetries": 3
+  }
+}

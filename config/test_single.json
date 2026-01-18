@@ -1,0 +1,14 @@
+{
+  "institutions": [
+    {
+      "name": "University of Waterloo",
+      "url": "https://uwaterloo.ca",
+      "programsPath": "/programs"
+    }
+  ],
+  "scraping": {
+    "requestDelayMs": 1000,
+    "requestTimeoutMs": 30000,
+    "maxRetries": 3
+  }
+}

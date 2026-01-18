@@ -1,0 +1,19 @@
+{
+  "institutions": [
+    {
+      "name": "University of Waterloo",
+      "url": "https://uwaterloo.ca/future-students/programs",
+      "programsPath": "/programs"
+    },
+    {
+      "name": "McMaster University",
+      "url": "https://www.mcmaster.ca/academics/programs",
+      "programsPath": "/programs"
+    }
+  ],
+  "scraping": {
+    "requestDelayMs": 2000,
+    "requestTimeoutMs": 60000,
+    "maxRetries": 3
+  }
+}

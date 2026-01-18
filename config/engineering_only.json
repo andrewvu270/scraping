@@ -1,0 +1,59 @@
+{
+  "institutions": [
+    {
+      "name": "University of Waterloo",
+      "url": "https://uwaterloo.ca/future-students/programs?field_program_type_value=Engineering",
+      "programsPath": "/engineering"
+    },
+    {
+      "name": "University of Toronto",
+      "url": "https://future.utoronto.ca/undergraduate-programs/engineering-science/",
+      "programsPath": "/engineering"
+    },
+    {
+      "name": "McMaster University",
+      "url": "https://www.eng.mcmaster.ca/future-students/programs",
+      "programsPath": "/engineering"
+    },
+    {
+      "name": "Western University",
+      "url": "https://www.eng.uwo.ca/undergraduate/programs/",
+      "programsPath": "/engineering"
+    },
+    {
+      "name": "Queen's University",
+      "url": "https://engineering.queensu.ca/Future-Students/Undergraduate-Programs.html",
+      "programsPath": "/engineering"
+    },
+    {
+      "name": "Toronto Metropolitan University",
+      "url": "https://www.torontomu.ca/engineering/",
+      "programsPath": "/engineering"
+    },
+    {
+      "name": "University of Ottawa",
+      "url": "https://engineering.uottawa.ca/undergraduate/programs",
+      "programsPath": "/engineering"
+    },
+    {
+      "name": "Carleton University",
+      "url": "https://carleton.ca/engineering-design/programs/",
+      "programsPath": "/engineering"
+    },
+    {
+      "name": "University of Guelph",
+      "url": "https://www.uoguelph.ca/engineering/",
+      "programsPath": "/engineering"
+    },
+    {
+      "name": "Ontario Tech University",
+      "url": "https://ontariotechu.ca/programs/engineering/",
+      "programsPath": "/engineering"
+    }
+  ],
+  "scraping": {
+    "requestDelayMs": 2000,
+    "requestTimeoutMs": 60000,
+    "maxRetries": 3
+  }
+}
